@@ -1,0 +1,21 @@
+{
+  "manifest_version": "1.0",
+  "media_file": "sample_forged.jpg",
+  "content_hash": {
+    "alg": "sha256",
+    "value": "73a318b9adfcbd0ac15ed48cf55c258fe9503f93f5bc3e95cc1fe7fad8d7d627"
+  },
+  "claim": {
+    "created_by": "Totally Not Arpit",
+    "tool": "media-provenance-verifier/demo-signer",
+    "created_at": "2026-07-17T23:46:03Z",
+    "actions": [
+      "captured",
+      "signed"
+    ]
+  },
+  "signature": {
+    "alg": "hmac-sha256",
+    "value": "53233b64fc5f22baf6d7ad8046c2b31fdc8058efc66629dcf6492ff9c5495cb2"
+  }
+}
